@@ -19,8 +19,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="Discover Tunisia est un guide de voyage pour découvrir la Tunisie.
-&#10;&#10;Projet de Développement mobile, ISAE Gafsa.&#10;"
+        android:text="Discover Tunisia est un guide de voyage pour découvrir la Tunisie.&#10;&#10;Projet de Développement mobile, ISAE Gafsa.&#10;"
         android:textColor="#2A2A2A"
         android:textSize="16sp" />
 
