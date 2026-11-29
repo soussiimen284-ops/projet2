@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Carte"
+            android:textColor="#1C1B1F"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Touchez un lieu pour l'ouvrir dans Google Maps."
+            android:textColor="#2A2A2A"
+            android:textSize="16sp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Médina de Tunis, Tunisie"
+            android:text="Médina de Tunis" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Site archéologique de Carthage, Tunisie"
+            android:text="Site archéologique de Carthage" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Sidi Bou Saïd, Tunisie"
+            android:text="Sidi Bou Saïd" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Hammamet, Tunisie"
+            android:text="Hammamet" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Grande Mosquée de Kairouan, Tunisie"
+            android:text="Grande Mosquée de Kairouan" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Amphithéâtre d'El Jem, Tunisie"
+            android:text="Amphithéâtre d'El Jem" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Douz, Tunisie"
+            android:text="Douz, porte du Sahara" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Tozeur, Tunisie"
+            android:text="Tozeur" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Djerba, Tunisie"
+            android:text="Djerba" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Tabarka, Tunisie"
+            android:text="Tabarka" />
+
+    </LinearLayout>
+</ScrollView>
