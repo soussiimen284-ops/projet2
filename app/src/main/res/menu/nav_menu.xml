@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_accueil"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Accueil" />
+        <item
+            android:id="@+id/nav_sidibousaid"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Sidi Bou Saïd" />
+        <item
+            android:id="@+id/nav_eljem"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="El Jem" />
+        <item
+            android:id="@+id/nav_tozeur"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Tozeur" />
+        <item
+            android:id="@+id/nav_djerba"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Djerba" />
+        <item
+            android:id="@+id/nav_carte"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Carte" />
+        <item
+            android:id="@+id/nav_apropos"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="À propos" />
+        <item
+            android:id="@+id/nav_contact"
+            android:icon="@android:drawable/ic_menu_call"
+            android:title="Contact" />
+    </group>
+</menu>
