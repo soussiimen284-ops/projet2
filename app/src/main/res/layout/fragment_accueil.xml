@@ -1,45 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF"
-    android:gravity="center_vertical"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:background="#FFF8F5">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Bienvenue en Tunisie !"
-        android:textColor="#1C1B1F"
-        android:textSize="36sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Explorez la richesse de nos destinations, des plages méditerranéennes au grand désert du Sahara."
-        android:textColor="#2A2A2A"
-        android:textSize="16sp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="Ouvrez le menu avec le bouton ☰ pour commencer l'aventure."
-        android:textColor="#2A2A2A"
-        android:textSize="16sp" />
-
-    <com.google.android.material.imageview.ShapeableImageView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="180dp"
-        android:layout_marginTop="32dp"
-        android:contentDescription="Drapeau de la Tunisie"
-        android:scaleType="centerCrop"
-        android:src="@drawable/drapeau_tunisie"
-        app:shapeAppearanceOverlay="@style/ImageArrondie" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
 
-</LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BIENVENUE EN TUNISIE 🇹🇳"
+            android:textColor="#C8102E"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Découvrez la beauté de notre pays"
+            android:textColor="#333333"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Explorez la richesse de nos destinations, des plages méditerranéennes au grand désert du Sahara."
+            android:textColor="#555555"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp"/>
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="28dp"
+            android:contentDescription="Drapeau de la Tunisie"
+            android:scaleType="centerCrop"
+            android:src="@drawable/drapeau_tunisie"
+            app:shapeAppearanceOverlay="@style/ImageArrondie"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Explorez, découvrez et vivez la Tunisie !"
+            android:textColor="#C8102E"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:background="#FCE4E8"
+            android:text="Ouvrez le menu ☰ pour commencer votre aventure."
+            android:textColor="#8B1028"
+            android:textSize="15sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
