@@ -38,7 +38,7 @@ public class MainActivity extends AppCompatActivity {
 
         // 4. Au premier lancement, afficher l'accueil
         if (savedInstanceState == null) {
-            afficherFragment(new AccueilFragment());
+            afficherFragment(new fragment_accueil());
             navigationView.setCheckedItem(R.id.nav_accueil);
         }
     }
@@ -47,21 +47,21 @@ public class MainActivity extends AppCompatActivity {
     private boolean ouvrirElement(MenuItem element) {
         int id = element.getItemId();
         if (id == R.id.nav_accueil) {
-            afficherFragment(new AccueilFragment());
+            afficherFragment(new fragment_accueil());
         } else if (id == R.id.nav_sidibousaid) {
-            afficherFragment(new SidiBouSaidFragment());
+            afficherFragment(new fragment_sidibousaid());
         } else if (id == R.id.nav_eljem) {
-            afficherFragment(new ElJemFragment());
+            afficherFragment(new fragment_eljam());
         } else if (id == R.id.nav_tozeur) {
-            afficherFragment(new TozeurFragment());
+            afficherFragment(new fragment_tozeur());
         } else if (id == R.id.nav_djerba) {
-            afficherFragment(new DjerbaFragment());
+            afficherFragment(new fragment_djerba());
         } else if (id == R.id.nav_carte) {
-            afficherFragment(new CarteFragment());
+            afficherFragment(new fragment_carte());
         } else if (id == R.id.nav_apropos) {
-            afficherFragment(new AProposFragment());
+            afficherFragment(new fragment_apropos());
         } else if (id == R.id.nav_contact) {
-            afficherFragment(new ContactFragment());
+            afficherFragment(new fragment_carte());
         }
         drawerLayout.closeDrawers();
         return true;
