@@ -1,0 +1,12 @@
+<resources>
+    <!--  Forme ronde (photo de l'en-tête)  -->
+    <style name="ImageRonde">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <!--  Coins arrondis (photos des destinations)  -->
+    <style name="ImageArrondie">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>
