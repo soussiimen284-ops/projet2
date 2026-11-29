@@ -1,9 +1,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.Projet2" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.DiscoverTunisia" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Couleur principale (boutons) -->
+        <item name="colorPrimary">#C8102E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <!-- Couleur de la barre d'état, dessinée par le DrawerLayout -->
+        <item name="android:colorPrimaryDark">#9B0A1F</item>
+        <!-- Couleur de l'élément choisi dans le menu -->
+        <item name="colorSecondaryContainer">#E4E4E4</item>
+        <item name="colorOnSecondaryContainer">#1C1B1F</item>
     </style>
 
-    <style name="Theme.Projet2" parent="Base.Theme.Projet2" />
+    <style name="Theme.DiscoverTunisia" parent="Base.Theme.DiscoverTunisia" />
 </resources>
