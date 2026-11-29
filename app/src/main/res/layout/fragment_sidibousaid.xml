@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sidi Bou Saïd"
+            android:textColor="#1C1B1F"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Le village bleu et blanc"
+            android:textColor="#1C1B1F"
+            android:textSize="20sp" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:contentDescription="Sidi Bou Saïd"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img1"
+            app:shapeAppearanceOverlay="@style/ImageArrondie" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:contentDescription="Sidi Bou Saïd"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img2"
+                app:shapeAppearanceOverlay="@style/ImageArrondie" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:contentDescription="Sidi Bou Saïd"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img3"
+                app:shapeAppearanceOverlay="@style/ImageArrondie" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Un village hors du temps"
+            android:textColor="#1C1B1F"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Perché sur une falaise au-dessus du golfe de Tunis, Sidi Bou Saïd est célèbre pour ses maisons blanches aux portes et fenêtres bleues. Flânez dans ses ruelles et profitez de la vue sur la mer."
+            android:textColor="#2A2A2A"
+            android:textSize="16sp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:onClick="ouvrirMaps"
+            android:tag="Sidi Bou Saïd, Tunisie"
+            android:text="Voir sur la carte" />
+
+    </LinearLayout>
+</ScrollView>s
