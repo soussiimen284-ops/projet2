@@ -44,7 +44,7 @@
             android:layout_marginTop="28dp"
             android:contentDescription="Drapeau de la Tunisie"
             android:scaleType="centerCrop"
-            android:src="@drawable/drapeau_tunisie"
+            android:src="@drawable/images"
             app:shapeAppearanceOverlay="@style/ImageArrondie"/>
 
         <TextView
