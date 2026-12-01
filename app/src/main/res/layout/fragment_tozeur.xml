@@ -4,7 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF">
+    android:background="#F4F8FA">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -16,17 +16,18 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Tozeur"
-            android:textColor="#1C1B1F"
+            android:textColor="#176B87"
             android:textSize="32sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
             android:layout_marginBottom="16dp"
             android:text="La porte du désert"
-            android:textColor="#1C1B1F"
-            android:textSize="20sp" />
+            android:textColor="#555555"
+            android:textSize="20sp"/>
 
         <com.google.android.material.imageview.ShapeableImageView
             android:layout_width="match_parent"
@@ -34,59 +35,62 @@
             android:contentDescription="Tozeur"
             android:scaleType="centerCrop"
             android:src="@drawable/l1"
-            app:shapeAppearanceOverlay="@style/ImageArrondie" />
+            app:shapeAppearanceOverlay="@style/ImageArrondie"/>
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
+            android:layout_marginTop="12dp"
             android:orientation="horizontal">
 
             <com.google.android.material.imageview.ShapeableImageView
                 android:layout_width="0dp"
                 android:layout_height="130dp"
-                android:layout_marginEnd="5dp"
+                android:layout_marginEnd="6dp"
                 android:layout_weight="1"
                 android:contentDescription="Tozeur"
                 android:scaleType="centerCrop"
                 android:src="@drawable/l3"
-                app:shapeAppearanceOverlay="@style/ImageArrondie" />
+                app:shapeAppearanceOverlay="@style/ImageArrondie"/>
 
             <com.google.android.material.imageview.ShapeableImageView
                 android:layout_width="0dp"
                 android:layout_height="130dp"
-                android:layout_marginStart="5dp"
+                android:layout_marginStart="6dp"
                 android:layout_weight="1"
                 android:contentDescription="Tozeur"
                 android:scaleType="centerCrop"
                 android:src="@drawable/l6"
-                app:shapeAppearanceOverlay="@style/ImageArrondie" />
+                app:shapeAppearanceOverlay="@style/ImageArrondie"/>
         </LinearLayout>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="22dp"
             android:text="Une oasis au bord du Sahara"
-            android:textColor="#1C1B1F"
-            android:textSize="20sp"
-            android:textStyle="bold" />
+            android:textColor="#176B87"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="5dp"
             android:text="Entourée de palmeraies, Tozeur est une oasis du sud-ouest tunisien. Sa médina aux briques jaunes décorées de motifs géométriques est unique, et le désert n'est pas loin."
-            android:textColor="#2A2A2A"
-            android:textSize="16sp" />
+            android:textColor="#444444"
+            android:textSize="16sp"/>
 
         <Button
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="#176B87"
             android:onClick="ouvrirMaps"
             android:tag="Tozeur, Tunisie"
-            android:text="Voir sur la carte" />
+            android:text="Voir sur la carte"
+            android:textColor="#FFFFFF"/>
 
     </LinearLayout>
 </ScrollView>

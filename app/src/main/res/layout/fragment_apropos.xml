@@ -1,26 +1,103 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:background="#F4F8FA">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="À propos"
-        android:textColor="#1C1B1F"
-        android:textSize="32sp"
-        android:textStyle="bold" />
+        android:orientation="vertical"
+        android:padding="24dp">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Discover Tunisia est un guide de voyage pour découvrir la Tunisie.&#10;&#10;Projet de Développement mobile, ISAE Gafsa.&#10;"
-        android:textColor="#2A2A2A"
-        android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="À propos"
+            android:textColor="#176B87"
+            android:textSize="30sp"
+            android:textStyle="bold" />
 
-</LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="DiscoverTunisia 🇹🇳"
+            android:textColor="#176B87"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Explore Tunisia, Discover its Beauty"
+            android:textColor="#555555"
+            android:textSize="16sp"
+            android:textStyle="italic" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:text="Bienvenue en Tunisie !&#10;&#10;DiscoverTunisia est une application mobile dédiée à la découverte du tourisme en Tunisie. Elle permet aux utilisateurs d'explorer les plus belles destinations touristiques et de découvrir la richesse culturelle et historique de notre pays."
+            android:textColor="#333333"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Notre objectif"
+            android:textColor="#176B87"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:text="Faciliter la découverte des lieux touristiques tunisiens à travers une application simple, pratique et accessible."
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Que propose notre application ?"
+            android:textColor="#176B87"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:text="✓ Découvrir les destinations touristiques.&#10;&#10;✓ Consulter des photos et des informations.&#10;&#10;✓ Localiser les lieux sur Google Maps.&#10;&#10;✓ Enregistrer ses destinations préférées."
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:text="Projet de Développement Mobile&#10;ISAE Gafsa&#10;&#10;Discover Tunisia, Love Tunisia ❤️"
+            android:textColor="#176B87"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

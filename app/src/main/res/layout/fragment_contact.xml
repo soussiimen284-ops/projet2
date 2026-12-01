@@ -1,26 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:background="#F4F8FA">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Contact"
-        android:textColor="#1C1B1F"
-        android:textSize="32sp"
-        android:textStyle="bold" />
+        android:orientation="vertical"
+        android:padding="24dp">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="Une question ou une suggestion ?&#10;Contactez l'équipe du projet Discover Tunisia, ISAE Gafsa."
-        android:textColor="#2A2A2A"
-        android:textSize="16sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contactez-nous"
+            android:textColor="#176B87"
+            android:textSize="30sp"
+            android:textStyle="bold"/>
 
-</LinearLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Nous sommes à votre écoute !"
+            android:textColor="#555555"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Une question ou une suggestion ? N'hésitez pas à nous contacter pour toute information concernant DiscoverTunisia."
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:text="✉️  Adresse e-mail\n\nVotre adresse e-mail"
+            android:textColor="#176B87"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:text="📞  Téléphone\n\nVotre numéro de téléphone"
+            android:textColor="#176B87"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:text="📍  Adresse\n\nISAEG Gafsa, Tunisie"
+            android:textColor="#176B87"
+            android:textSize="17sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="Merci de découvrir la Tunisie avec nous ! 🇹🇳"
+            android:textColor="#176B87"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>
