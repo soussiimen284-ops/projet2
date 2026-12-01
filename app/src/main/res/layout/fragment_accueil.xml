@@ -42,10 +42,10 @@
             android:layout_width="match_parent"
             android:layout_height="220dp"
             android:layout_marginTop="28dp"
-            android:contentDescription="Drapeau de la Tunisie"
             android:scaleType="centerCrop"
+            android:contentDescription="Drapeau de la Tunisie"
             android:src="@drawable/images"
-            app:shapeAppearanceOverlay="@style/ImageArrondie"/>
+            />
 
         <TextView
             android:layout_width="wrap_content"

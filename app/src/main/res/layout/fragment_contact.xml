@@ -52,7 +52,7 @@
             android:layout_marginTop="14dp"
             android:padding="18dp"
             android:background="#FFFFFF"
-            android:text="📞  Téléphone\n\nVotre numéro de téléphone"
+            android:text="📞 Téléphone\n\nVotre numéro de téléphone"
             android:textColor="#176B87"
             android:textSize="17sp"/>
 
@@ -62,7 +62,7 @@
             android:layout_marginTop="14dp"
             android:padding="18dp"
             android:background="#FFFFFF"
-            android:text="📍  Adresse\n\nISAEG Gafsa, Tunisie"
+            android:text="📍Adresse\n\nISAEG Gafsa, Tunisie"
             android:textColor="#176B87"
             android:textSize="17sp"/>
 

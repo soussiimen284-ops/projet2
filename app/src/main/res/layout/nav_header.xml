@@ -13,12 +13,10 @@
         android:id="@+id/imageProfil"
         android:layout_width="110dp"
         android:layout_height="110dp"
-        android:contentDescription="Drapeau de la Tunisie"
         android:scaleType="centerCrop"
         android:src="@drawable/tun"
-        app:shapeAppearanceOverlay="@style/ImageRonde"
         app:strokeColor="#FFFFFF"
-        app:strokeWidth="3dp" />
+        app:strokeWidth="3dp"/>
 
     <TextView
         android:id="@+id/textApplication"

@@ -32,10 +32,9 @@
         <com.google.android.material.imageview.ShapeableImageView
             android:layout_width="match_parent"
             android:layout_height="230dp"
-            android:contentDescription="Sidi Bou Saïd"
             android:scaleType="centerCrop"
             android:src="@drawable/img1"
-            app:shapeAppearanceOverlay="@style/ImageArrondie"/>
+           />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -48,20 +47,18 @@
                 android:layout_height="135dp"
                 android:layout_marginEnd="6dp"
                 android:layout_weight="1"
-                android:contentDescription="Sidi Bou Saïd"
                 android:scaleType="centerCrop"
                 android:src="@drawable/img2"
-                app:shapeAppearanceOverlay="@style/ImageArrondie"/>
+               />
 
             <com.google.android.material.imageview.ShapeableImageView
                 android:layout_width="0dp"
                 android:layout_height="135dp"
                 android:layout_marginStart="6dp"
                 android:layout_weight="1"
-                android:contentDescription="Sidi Bou Saïd"
                 android:scaleType="centerCrop"
                 android:src="@drawable/img3"
-                app:shapeAppearanceOverlay="@style/ImageArrondie"/>
+                />
         </LinearLayout>
 
         <TextView

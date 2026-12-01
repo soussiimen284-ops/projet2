@@ -43,7 +43,7 @@
             android:layout_marginTop="25dp"
             android:background="#FFFFFF"
             android:padding="18dp"
-            android:text="Bienvenue en Tunisie !&#10;&#10;DiscoverTunisia est une application mobile dédiée à la découverte du tourisme en Tunisie. Elle permet aux utilisateurs d'explorer les plus belles destinations touristiques et de découvrir la richesse culturelle et historique de notre pays."
+            android:text="Bienvenue en Tunisie !DiscoverTunisia est une application mobile dédiée à la découverte du tourisme en Tunisie. Elle permet aux utilisateurs d'explorer les plus belles destinations touristiques et de découvrir la richesse culturelle et historique de notre pays."
             android:textColor="#333333"
             android:textSize="16sp"
             android:lineSpacingExtra="5dp" />
@@ -66,7 +66,7 @@
             android:text="Faciliter la découverte des lieux touristiques tunisiens à travers une application simple, pratique et accessible."
             android:textColor="#444444"
             android:textSize="16sp"
-            android:lineSpacingExtra="5dp" />
+            />
 
         <TextView
             android:layout_width="wrap_content"
@@ -86,7 +86,7 @@
             android:text="✓ Découvrir les destinations touristiques.&#10;&#10;✓ Consulter des photos et des informations.&#10;&#10;✓ Localiser les lieux sur Google Maps.&#10;&#10;✓ Enregistrer ses destinations préférées."
             android:textColor="#444444"
             android:textSize="16sp"
-            android:lineSpacingExtra="5dp" />
+            />
 
         <TextView
             android:layout_width="match_parent"

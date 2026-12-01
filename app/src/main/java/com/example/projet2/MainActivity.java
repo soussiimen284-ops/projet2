@@ -67,7 +67,7 @@ public class MainActivity extends AppCompatActivity {
         return true;
     }
 
-    // Place un fragment dans la zone conteneurFragment
+
     private void afficherFragment(Fragment fragment) {
         getSupportFragmentManager()
                 .beginTransaction()
@@ -75,7 +75,7 @@ public class MainActivity extends AppCompatActivity {
                 .commit();
     }
 
-    // Appelée par les boutons (android:onClick="ouvrirMaps") : ouvre le lieu dans Google Maps
+
     public void ouvrirMaps(View vue) {
         String lieu = (String) vue.getTag();
         Uri adresse = Uri.parse("https://www.google.com/maps/search/?api=1&query=" + Uri.encode(lieu));
